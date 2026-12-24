@@ -206,7 +206,7 @@ export async function getActiveOutgoingNumber(organizationId: string, numberId?:
       : { organizationId, status: 'ACTIVE', outgoingEnabled: true },
     numberId ? {} : { sort: { createdAt: 1 } },
   );
-  if (!row) throw new ValidationError('Get a Trizen virtual number before placing calls');
+  if (!row) throw new ValidationError('Get a Dialog virtual number before placing calls');
   return { ...row, id: row._id };
 }
 

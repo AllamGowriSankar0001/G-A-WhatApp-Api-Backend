@@ -25,7 +25,7 @@ import type {
 } from './calling.schemas';
 
 const PRIVACY_NOTE =
-  'Your personal phone number stays private. Calls use a Trizen virtual number so both sides stay masked.';
+  'Your personal phone number stays private. Calls use a Dialog virtual number so both sides stay masked.';
 
 type ContactRow = Document & {
   _id: string;
@@ -355,7 +355,7 @@ export async function getCallingSettings(organizationId: string): Promise<Callin
     { sort: { createdAt: 1 } },
   );
   return {
-    providerName: 'Trizen Voice',
+    providerName: 'Dialog Voice',
     providerStatus: number ? 'connected' : 'disconnected',
     virtualNumber: number ? formatVirtualNumber(number.e164) : 'No number activated',
     callerIdDisplay: settings.callerIdDisplay,

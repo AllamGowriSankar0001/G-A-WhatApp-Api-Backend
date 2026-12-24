@@ -16,7 +16,7 @@ const SERVICE_VERSION = '0.1.0';
 export function getLiveness(): HealthCheckDto {
   const env = validateEnv();
   return {
-    service: 'trizendialog-backend',
+    service: 'dialog-backend',
     status: 'ok',
     timestamp: new Date().toISOString(),
     environment: env.NODE_ENV,
@@ -34,7 +34,7 @@ export async function getReadiness(): Promise<ReadinessCheckDto> {
     : 'not_ready';
 
   return {
-    service: 'trizendialog-backend',
+    service: 'dialog-backend',
     status,
     timestamp: new Date().toISOString(),
     checks: {

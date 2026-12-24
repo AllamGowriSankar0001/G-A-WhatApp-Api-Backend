@@ -1,12 +1,12 @@
 ---
-description: TrizenDialog Backend Standards
-globs: trizendialog-backend/**
+description: Dialog Backend Standards
+globs: src/**
 alwaysApply: false
 ---
 
-# TrizenDialog Backend Rules
+# Dialog Backend Rules
 
-**Scope:** `trizendialog-backend/` only.
+**Scope:** backend source files only.
 
 ## Core Principle
 

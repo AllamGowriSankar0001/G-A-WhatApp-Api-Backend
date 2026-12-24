@@ -47,9 +47,9 @@ export function createApp(): Application {
   app.get('/', (_req, res) => {
     res.status(200).json({
       success: true,
-      message: 'TrizenDialog backend',
+      message: 'Dialog backend',
       data: {
-        service: 'trizendialog-backend',
+        service: 'dialog-backend',
         health: '/api/v1/health',
         readiness: '/api/v1/health/ready',
       },

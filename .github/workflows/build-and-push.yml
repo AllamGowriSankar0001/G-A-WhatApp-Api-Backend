@@ -1,4 +1,4 @@
-name: Build and Push TrizenDialog Backend
+name: Build and Push Dialog Backend
 
 on:
   push:

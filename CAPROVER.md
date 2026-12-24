@@ -1,4 +1,4 @@
-# CapRover deployment — TrizenDialog
+# CapRover deployment — Dialog
 
 ## Important: env vars live in CapRover UI, not in `captain-definition`
 

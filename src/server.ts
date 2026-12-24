@@ -9,7 +9,7 @@ import { startWorkers, stopWorkers } from './workers';
 
 async function startServer(): Promise<void> {
   const env = validateEnv();
-  logger.info('Starting TrizenDialog backend', {
+  logger.info('Starting Dialog backend', {
     nodeEnv: env.NODE_ENV,
     mongoConfigured: Boolean(getMongoUri()),
     corsOrigins: getCorsOrigins(),
@@ -45,7 +45,7 @@ async function startServer(): Promise<void> {
   const port = env.PORT;
 
   const server = app.listen(port, '0.0.0.0', () => {
-    logger.info('TrizenDialog backend listening', {
+    logger.info('Dialog backend listening', {
       port,
       health: `http://localhost:${port}/api/v1/health`,
       readiness: `http://localhost:${port}/api/v1/health/ready`,

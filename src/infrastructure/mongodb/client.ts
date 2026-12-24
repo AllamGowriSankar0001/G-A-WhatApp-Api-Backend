@@ -3,7 +3,7 @@ import logger from '../logging/logger';
 import { getMongoUri } from '../../config/env';
 import { InternalServerError } from '../../shared/errors/AppError';
 
-const GLOBAL_MONGO_KEY = Symbol.for('trizendialog.mongodb');
+const GLOBAL_MONGO_KEY = Symbol.for('dialog.mongodb');
 
 type MongoGlobalStore = typeof globalThis & {
   [GLOBAL_MONGO_KEY]?: MongoClient;

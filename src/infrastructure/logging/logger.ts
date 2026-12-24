@@ -17,7 +17,7 @@ const logger = winston.createLogger({
     winston.format.errors({ stack: true }),
     winston.format.json(),
   ),
-  defaultMeta: { service: 'trizendialog-backend' },
+  defaultMeta: { service: 'dialog-backend' },
   transports: [
     new winston.transports.File({
       filename: path.join(logsDir, 'error.log'),

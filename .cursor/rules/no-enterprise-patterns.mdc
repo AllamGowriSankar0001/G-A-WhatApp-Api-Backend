@@ -1,10 +1,10 @@
 ---
-description: Prevent unnecessary enterprise patterns in TrizenDialog.
+description: Prevent unnecessary enterprise patterns in Dialog.
 alwaysApply: false
 ---
 # No Enterprise Boilerplate
 
-TrizenDialog is a pragmatic Node.js service.
+Dialog is a pragmatic Node.js service.
 
 Do not introduce enterprise patterns unless a measurable need exists.
 

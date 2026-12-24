@@ -1,7 +1,7 @@
 {
-  "name": "trizendialog-backend",
+  "name": "dialog-backend",
   "version": "0.1.0",
-  "description": "TrizenDialog — internal WhatsApp notification platform",
+  "description": "Dialog — internal WhatsApp notification platform",
   "main": "dist/server.js",
   "scripts": {
     "build": "tsc",

@@ -1,5 +1,5 @@
 ---
-description: TrizenDialog implementation style. Prefer functional modules. Classes only when they provide measurable value.
+description: Dialog backend implementation style. Prefer functional modules. Classes only when they provide measurable value.
 alwaysApply: false
 ---
 # Functional-First Architecture

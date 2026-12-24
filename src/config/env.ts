@@ -35,7 +35,7 @@ const envSchema = z.object({
 
   CORS_ORIGIN: z.string().optional(),
 
-  /** Public URL of the TrizenDialog console — optional alias; merged into CORS allowlist when set. */
+  /** Public URL of the Dialog console — optional alias; merged into CORS allowlist when set. */
   FRONTEND_URL: z.string().url().optional(),
 
   META_API_VERSION: z.string().default('v23.0'),

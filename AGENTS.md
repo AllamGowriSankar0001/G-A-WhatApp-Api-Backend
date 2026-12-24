@@ -1,10 +1,10 @@
-# TrizenDialog Backend
+# Dialog Backend
 
 Before implementing any code, read:
 
 | File | Authority |
 |------|-----------|
-| `.cursor/rules/trizendialog.mdc` | Architecture boundaries, API contracts, MongoDB, queues, Meta, security |
+| `.cursor/rules/dialog-backend.mdc` | Architecture boundaries, API contracts, MongoDB, queues, Meta, security |
 | `.cursor/rules/implementation-style.mdc` | Implementation shape — functional modules by default, rare classes |
 | `.cursor/rules/no-enterprise-patterns.mdc` | No bases, interfaces-per-class, factories, or file sprawl |
 

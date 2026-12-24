@@ -23,7 +23,7 @@ async function main(): Promise<void> {
   const organization = await organizations.findOneAndUpdate(
     { slug: 'trizen' },
     {
-      $set: { name: 'Trizen', isActive: true, updatedAt: now },
+      $set: { name: 'Dialog', isActive: true, updatedAt: now },
       $setOnInsert: { _id: randomUUID(), slug: 'trizen', createdAt: now },
     },
     { upsert: true, returnDocument: 'after' },

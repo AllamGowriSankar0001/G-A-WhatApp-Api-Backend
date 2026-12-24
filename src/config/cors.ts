@@ -32,7 +32,7 @@ export function createCorsOptions(env: Env = validateEnv()): CorsOptions {
   if (allowedOrigins.length === 0) {
     if (env.NODE_ENV === 'production') {
       throw new Error(
-        'CORS_ORIGIN is required in production — set the TrizenDialog frontend URL(s), comma-separated',
+        'CORS_ORIGIN is required in production — set the Dialog frontend URL(s), comma-separated',
       );
     }
 
